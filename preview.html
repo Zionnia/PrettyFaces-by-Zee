@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PrettyFaces by Zee</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: #fff;
+      color: #333;
+    }
+
+    header {
+      background: #000;
+      color: #ffc0cb;
+      padding: 25px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      letter-spacing: 2px;
+      font-size: 2em;
+    }
+
+    nav {
+      text-align: center;
+      padding: 12px;
+      background: #ffc0cb;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #000;
+      font-weight: bold;
+    }
+
+    .hero {
+      background: url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9') center/cover;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 1px 1px 5px black;
+      font-size: 2em;
+    }
+
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #000;
+      border-bottom: 2px solid #ffc0cb;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      border: 1px solid #ffc0cb;
+      padding: 20px;
+      text-align: center;
+      border-radius: 10px;
+      background: #fff5f7;
+    }
+
+    .booking form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    input, textarea, select {
+      margin-bottom: 15px;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      background: #000;
+      color: #ffc0cb;
+      padding: 12px;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #333;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #000;
+      color: #ffc0cb;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>PrettyFaces by Zee</h1>
+  <p>Luxury Makeup Artist ✨</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#services">Services</a>
+  <a href="#booking">Book Now</a>
+</nav>
+
+<div class="hero">
+  Soft Glam • Bridal • Full Glam 💄
+</div>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    Hi! I’m Zee, a professional makeup artist specializing in soft glam, full glam, and bridal looks. I’m passionate about enhancing your natural beauty and making you feel confident for every occasion.
+  </p>
+</section>
+
+<section id="services">
+  <h2>Services</h2>
+  <div class="services">
+    <div class="card">
+      <h3>Bridal Makeup</h3>
+      <p>$120</p>
+    </div>
+    <div class="card">
+      <h3>Soft Glam</h3>
+      <p>$40</p>
+    </div>
+    <div class="card">
+      <h3>Full Glam</h3>
+      <p>$90</p>
+    </div>
+  </div>
+</section>
+
+<section id="booking" class="booking">
+  <h2>Book an Appointment</h2>
+
+  <form action="https://formspree.io/f/xpqepkya" method="POST">
+    <input type="text" name="name" placeholder="Full Name" required>
+
+    <input type="email" name="email" placeholder="Email Address" required>
+
+    <input type="tel" name="phone" placeholder="Phone Number" required>
+
+    <label>Select Service</label>
+    <select name="service" required>
+      <option value="">Choose a service</option>
+      <option>Bridal Makeup ($120)</option>
+      <option>Soft Glam ($40)</option>
+      <option>Full Glam ($90)</option>
+    </select>
+
+    <label>Appointment Date</label>
+    <input type="date" name="date" required>
+
+    <label>Appointment Time</label>
+    <input type="time" name="time" required>
+
+    <textarea name="message" placeholder="Tell me your desired look, location, or details..." required></textarea>
+
+    <!-- Spam protection -->
+    <input type="text" name="_gotcha" style="display:none">
+
+    <button type="submit">Book Appointment</button>
+  </form>
+
+</section>
+
+<footer>
+  <p>© 2026 PrettyFaces by Zee</p>
+</footer>
+
+</body>
+</html>
